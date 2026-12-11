@@ -272,7 +272,7 @@ def json_ld(rows: list[dict]) -> str:
                 "@id": PAGE,
                 "url": PAGE,
                 "name": "Exact Discrete Games",
-                "description": "Exact closed-form solutions to discrete strategic problems under uncertainty, starting with discrete versions of games.",
+                "description": "Exact closed-form solutions of discrete games.",
                 "creditText": "The research on this page is created using Claude AI models.",
                 "inLanguage": "en",
                 "isPartOf": {"@type": "WebSite", "name": "Jari Kuikanmäki", "url": f"{SITE}/"},
@@ -383,7 +383,7 @@ PAGE_TEMPLATE = """<!doctype html>
           <span class="eyebrow">Artificial intelligence research</span>
           <h1 class="mt-6 font-display text-4xl font-bold leading-[1.05] sm:text-5xl lg:text-6xl">Exact Discrete Games</h1>
           <p class="mt-6 max-w-3xl text-base leading-relaxed text-muted-foreground sm:text-lg">
-            Exact closed-form solutions to discrete strategic problems under uncertainty, starting with discrete versions of games.
+            Exact closed-form solutions of discrete games.
             Each preprint is paired with the programs that compute its results and the Lean proofs that check them.
           </p>
           <p class="mt-4 max-w-3xl text-base leading-relaxed text-muted-foreground sm:text-lg">
