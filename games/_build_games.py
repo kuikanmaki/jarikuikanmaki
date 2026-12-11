@@ -467,6 +467,8 @@ PAGE_TEMPLATE = """<!doctype html>
       }
     });
   </script>
+  <script src="/data/origins-editions.js"></script>
+  <script src="/script.js?v=20261116a"></script>
 </body>
 </html>
 """
