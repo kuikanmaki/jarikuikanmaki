@@ -429,16 +429,16 @@ img {
   --homepage-book-shadow: 0 16px 32px -12px hsl(var(--foreground) / 0.25);
 }
 /* Keep display heads tight; leave eyebrows / nav / footer tracking alone. */
-:is(.homepage, .origins-page, .sources-page) h1,
-:is(.homepage, .origins-page, .sources-page) h2,
-:is(.homepage, .origins-page, .sources-page) h3 { letter-spacing: 0; }
-:is(.homepage, .origins-page, .sources-page) .eyebrow {
+:is(.homepage, .origins-page, .sources-page, .games-page) h1,
+:is(.homepage, .origins-page, .sources-page, .games-page) h2,
+:is(.homepage, .origins-page, .sources-page, .games-page) h3 { letter-spacing: 0; }
+:is(.homepage, .origins-page, .sources-page, .games-page) .eyebrow {
   font-size: 0.8125rem;
   line-height: 1.6;
   font-weight: 600;
   gap: 0.625rem;
 }
-:is(.homepage, .origins-page, .sources-page) .eyebrow::before { width: 1.75rem; flex-shrink: 0; }
+:is(.homepage, .origins-page, .sources-page, .games-page) .eyebrow::before { width: 1.75rem; flex-shrink: 0; }
 .homepage #top > .container-narrow,
 .homepage #book > .container-narrow { gap: 2rem; }
 .homepage #top h1 {
@@ -470,16 +470,16 @@ img {
 .homepage #book .book-cover-shadow { box-shadow: var(--homepage-book-shadow); }
 .homepage #book .border-l-2 { margin-top: 1.5rem; padding-left: 1rem; }
 .homepage #book .border-l-2 p:first-child { font-size: 0.8125rem; }
-:is(.homepage, .origins-page, .sources-page) main .flex:has(> a.btn) { gap: 0.625rem; margin-top: 1.75rem; }
-:is(.homepage, .origins-page, .sources-page) .btn { font-size: 0.8125rem; font-weight: 600; padding-inline: 1.125rem; }
-:is(.homepage, .origins-page, .sources-page) .btn-text {
+:is(.homepage, .origins-page, .sources-page, .games-page) main .flex:has(> a.btn) { gap: 0.625rem; margin-top: 1.75rem; }
+:is(.homepage, .origins-page, .sources-page, .games-page) .btn { font-size: 0.8125rem; font-weight: 600; padding-inline: 1.125rem; }
+:is(.homepage, .origins-page, .sources-page, .games-page) .btn-text {
   background: transparent;
   border: 1px solid transparent;
   padding-inline: 0;
   color: hsl(var(--foreground));
 }
-:is(.homepage, .origins-page, .sources-page) .btn-text:hover { color: hsl(var(--accent)); text-decoration: underline; text-underline-offset: 0.25rem; }
-:is(.homepage, .origins-page, .sources-page) a:focus-visible { outline: 2px solid hsl(var(--accent)); outline-offset: 4px; }
+:is(.homepage, .origins-page, .sources-page, .games-page) .btn-text:hover { color: hsl(var(--accent)); text-decoration: underline; text-underline-offset: 0.25rem; }
+:is(.homepage, .origins-page, .sources-page, .games-page) a:focus-visible { outline: 2px solid hsl(var(--accent)); outline-offset: 4px; }
 .homepage #contact h2 { font-size: 2rem; line-height: 1.15; margin-top: 1rem; }
 .homepage #contact p { max-width: 38rem; margin-inline: auto; line-height: 1.75; margin-top: 1.25rem; }
 .homepage #contact p + div { margin-top: 1.75rem; }
@@ -501,7 +501,7 @@ img {
   .homepage #book .btn-text { flex-basis: 100%; justify-content: flex-start; }
 }
 @media (max-width: 639px) {
-  :is(.homepage, .origins-page, .sources-page) .btn { white-space: normal; min-height: 2.75rem; height: auto; padding-block: 0.625rem; line-height: 1.4; }
+  :is(.homepage, .origins-page, .sources-page, .games-page) .btn { white-space: normal; min-height: 2.75rem; height: auto; padding-block: 0.625rem; line-height: 1.4; }
   /* Sources buy strip: keep compact chips — don't inherit the tall mobile .btn scale. */
   .sources-page .sources-banner-cta .btn {
     white-space: nowrap;
@@ -514,7 +514,7 @@ img {
 }
 @media (prefers-reduced-motion: reduce) {
   .homepage { scroll-behavior: auto; }
-  :is(.homepage, .origins-page, .sources-page) .btn { transition: none; }
+  :is(.homepage, .origins-page, .sources-page, .games-page) .btn { transition: none; }
 }
 
 /* Book and Sources pages share the homepage's editorial rhythm. */

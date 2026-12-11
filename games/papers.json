@@ -1,0 +1,34 @@
+{
+  "github_repo": "https://github.com/jaakkokulhia/game-theory-pack",
+  "github_branch": "main",
+  "papers": [
+    {
+      "id": "kuhn",
+      "concept_doi": "10.5281/zenodo.24948516",
+      "github_folder": "kuhn",
+      "order": 1,
+      "models": ["Claude Opus 5.5", "Claude Fable 5.2"]
+    },
+    {
+      "id": "war",
+      "concept_doi": "10.5281/zenodo.24948637",
+      "github_folder": "war",
+      "order": 2,
+      "models": ["Claude Opus 5.5", "Claude Fable 5.2"]
+    },
+    {
+      "id": "auctions",
+      "concept_doi": "10.5281/zenodo.24948719",
+      "github_folder": "auctions",
+      "order": 3,
+      "models": ["Claude Opus 5.5", "Claude Fable 5.2"]
+    },
+    {
+      "id": "von-neumann",
+      "concept_doi": "10.5281/zenodo.24840889",
+      "github_folder": "von_neumann",
+      "order": 4,
+      "models": ["Claude Opus 5.5", "Claude Fable 5.2"]
+    }
+  ]
+}

@@ -1,0 +1,615 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Exact Discrete Games — Jari Kuikanmäki</title>
+  <meta name="description" content="Exact closed-form solutions to discrete games under uncertainty, by Jaakko Kulhia and Jari Kuikanmäki. Preprints, programs, and Lean proofs." />
+  <meta name="author" content="Jari Kuikanmäki" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://jarikuikanmaki.com/games/" />
+
+  <meta property="og:title" content="Exact Discrete Games — Jari Kuikanmäki" />
+  <meta property="og:description" content="Exact closed-form solutions to discrete games under uncertainty. Preprints, programs, and Lean proofs." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://jarikuikanmaki.com/games/" />
+  <meta property="og:site_name" content="Jari Kuikanmäki" />
+  <meta property="og:image" content="https://jarikuikanmaki.com/assets/img/index-preview-card.jpg" />
+  <meta property="og:image:alt" content="Exact Discrete Games — Jari Kuikanmäki" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Exact Discrete Games — Jari Kuikanmäki" />
+  <meta name="twitter:description" content="Exact closed-form solutions to discrete games under uncertainty. Preprints, programs, and Lean proofs." />
+  <meta name="twitter:image" content="https://jarikuikanmaki.com/assets/img/index-preview-card.jpg" />
+
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png" />
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://jarikuikanmaki.com/games/",
+      "url": "https://jarikuikanmaki.com/games/",
+      "name": "Exact Discrete Games",
+      "description": "Exact closed-form solutions to discrete strategic problems under uncertainty, starting with discrete versions of games.",
+      "creditText": "The research on this page is created using Claude AI models.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Jari Kuikanmäki",
+        "url": "https://jarikuikanmaki.com/"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Jari Kuikanmäki",
+        "url": "https://jarikuikanmaki.com/",
+        "sameAs": "https://orcid.org/0009-0007-3667-0355"
+      },
+      "hasPart": [
+        {
+          "@id": "https://jarikuikanmaki.com/games/#kuhn"
+        },
+        {
+          "@id": "https://jarikuikanmaki.com/games/#war"
+        },
+        {
+          "@id": "https://jarikuikanmaki.com/games/#auctions"
+        },
+        {
+          "@id": "https://jarikuikanmaki.com/games/#von-neumann"
+        }
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://jarikuikanmaki.com/games/#kuhn",
+      "headline": "Kuhn Poker with n Cards and Any Bet Size: The Value and Optimal Play Without Randomisation",
+      "name": "Kuhn Poker with n Cards and Any Bet Size: The Value and Optimal Play Without Randomisation",
+      "abstract": "We study Kuhn poker with a deck of n cards and a bet of β chips. For the bet 1, optimal strategies had been computed numerically, without a proof for general n. For every β > 0 and every n above explicit bounds, we give the value, describe all optimal strategies, and characterise when each player can play optimally without randomising. For the bet 1 we settle every deck size: the first player can do without randomisation exactly when n ≡ 1, 11 or 13 (mod 18), the second exactly when n ≡ 1 (mod 6), and we determine what randomisation is worth to each. For every rational bet it is worth at most of order 1/n² chips per deal to the first player and 1/n to the second.",
+      "description": "We study Kuhn poker with a deck of n cards and a bet of β chips. For the bet 1, optimal strategies had been computed numerically, without a proof for general n. For every β > 0 and every n above explicit bounds, we give the value, describe all optimal strategies, and characterise when each player can play optimally without randomising. For the bet 1 we settle every deck size: the first player can do without randomisation exactly when n ≡ 1, 11 or 13 (mod 18), the second exactly when n ≡ 1 (mod 6), and we determine what randomisation is worth to each. For every rational bet it is worth at most of order 1/n² chips per deal to the first player and 1/n to the second.",
+      "datePublished": "2026-12-07",
+      "inLanguage": "en",
+      "url": "https://jarikuikanmaki.com/games/#kuhn",
+      "sameAs": "https://doi.org/10.5281/zenodo.24950569",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Jaakko Kulhia"
+        },
+        {
+          "@type": "Person",
+          "name": "Jari Kuikanmäki",
+          "url": "https://jarikuikanmaki.com/",
+          "sameAs": "https://orcid.org/0009-0007-3667-0355"
+        }
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "Zenodo",
+        "url": "https://zenodo.org"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI",
+          "value": "10.5281/zenodo.24950569"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI",
+          "value": "10.5281/zenodo.24948516"
+        }
+      ],
+      "isPartOf": {
+        "@id": "https://jarikuikanmaki.com/games/"
+      },
+      "hasPart": [
+        {
+          "@type": "SoftwareSourceCode",
+          "name": "Programs",
+          "codeRepository": "https://github.com/jaakkokulhia/game-theory-pack/tree/main/kuhn",
+          "programmingLanguage": "Python"
+        },
+        {
+          "@type": "SoftwareSourceCode",
+          "name": "Lean proofs",
+          "codeRepository": "https://github.com/jaakkokulhia/game-theory-pack/tree/main/kuhn/lean",
+          "programmingLanguage": "Lean"
+        }
+      ],
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "creditText": "Created using Claude Opus 5.5 and Claude Fable 5.2.",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "aiModel",
+          "name": "AI model",
+          "value": "Claude Opus 5.5"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "aiModel",
+          "name": "AI model",
+          "value": "Claude Fable 5.2"
+        }
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://jarikuikanmaki.com/games/#war",
+      "headline": "Equilibria of the Finite War of Attrition",
+      "name": "Equilibria of the Finite War of Attrition",
+      "abstract": "In the finite war of attrition, two players choose quitting times in {0, . . . , x}; both pay one unit per period until the first quits, the other wins a prize V, and a tie gives each the share α ≤ ½. Its symmetric equilibrium was known for α > 0; we found no earlier determination of its other equilibria. We give the symmetric equilibrium as a backward recursion, with payoff αV times the probability of quitting at once if αV \u003c x. For V > 1 and αV ∉ ℤ, there are 1 + 2 max(0, x − ⌊αV⌋) subgame-perfect equilibria, and every Nash equilibrium is symmetric or has a player conceding at once; for V \u003c 1 there are 3ˣ. With private values and bids on a grid, symmetric pure equilibria exist only for x ≤ 3.",
+      "description": "In the finite war of attrition, two players choose quitting times in {0, . . . , x}; both pay one unit per period until the first quits, the other wins a prize V, and a tie gives each the share α ≤ ½. Its symmetric equilibrium was known for α > 0; we found no earlier determination of its other equilibria. We give the symmetric equilibrium as a backward recursion, with payoff αV times the probability of quitting at once if αV \u003c x. For V > 1 and αV ∉ ℤ, there are 1 + 2 max(0, x − ⌊αV⌋) subgame-perfect equilibria, and every Nash equilibrium is symmetric or has a player conceding at once; for V \u003c 1 there are 3ˣ. With private values and bids on a grid, symmetric pure equilibria exist only for x ≤ 3.",
+      "datePublished": "2026-12-07",
+      "inLanguage": "en",
+      "url": "https://jarikuikanmaki.com/games/#war",
+      "sameAs": "https://doi.org/10.5281/zenodo.24950558",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Jaakko Kulhia"
+        },
+        {
+          "@type": "Person",
+          "name": "Jari Kuikanmäki",
+          "url": "https://jarikuikanmaki.com/",
+          "sameAs": "https://orcid.org/0009-0007-3667-0355"
+        }
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "Zenodo",
+        "url": "https://zenodo.org"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI",
+          "value": "10.5281/zenodo.24950558"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI",
+          "value": "10.5281/zenodo.24948637"
+        }
+      ],
+      "isPartOf": {
+        "@id": "https://jarikuikanmaki.com/games/"
+      },
+      "hasPart": [
+        {
+          "@type": "SoftwareSourceCode",
+          "name": "Programs",
+          "codeRepository": "https://github.com/jaakkokulhia/game-theory-pack/tree/main/war",
+          "programmingLanguage": "Python"
+        },
+        {
+          "@type": "SoftwareSourceCode",
+          "name": "Lean proofs",
+          "codeRepository": "https://github.com/jaakkokulhia/game-theory-pack/tree/main/war/lean",
+          "programmingLanguage": "Lean"
+        }
+      ],
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "creditText": "Created using Claude Opus 5.5 and Claude Fable 5.2.",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "aiModel",
+          "name": "AI model",
+          "value": "Claude Opus 5.5"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "aiModel",
+          "name": "AI model",
+          "value": "Claude Fable 5.2"
+        }
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://jarikuikanmaki.com/games/#auctions",
+      "headline": "Equilibria of Discrete First-Price and All-Pay Auctions and Their Continuous Benchmarks",
+      "name": "Equilibria of Discrete First-Price and All-Pay Auctions and Their Continuous Benchmarks",
+      "abstract": "We study first-price and all-pay auctions in which values and bids lie in {0, 1, . . . , x} and values are independent and uniform. The existence of pure equilibria was known only in part, and the distance of equilibria from those of the continuous auctions had not been measured. In the first-price auction with three bidders, a symmetric pure equilibrium exists if and only if x is not a multiple of 3 or x ≤ 3; apart from x = 3, a bidder with value v bids ⌊2v/3⌋. In the all-pay auction with two bidders, pure equilibria exist if and only if x ≤ 5 or x = 8, under either tie rule. When ties are lost, the symmetric mixed equilibrium has highest bid x/2 + ¼ ln x + O(1) and expected payment x/6 + ¼ ln x + O(1).",
+      "description": "We study first-price and all-pay auctions in which values and bids lie in {0, 1, . . . , x} and values are independent and uniform. The existence of pure equilibria was known only in part, and the distance of equilibria from those of the continuous auctions had not been measured. In the first-price auction with three bidders, a symmetric pure equilibrium exists if and only if x is not a multiple of 3 or x ≤ 3; apart from x = 3, a bidder with value v bids ⌊2v/3⌋. In the all-pay auction with two bidders, pure equilibria exist if and only if x ≤ 5 or x = 8, under either tie rule. When ties are lost, the symmetric mixed equilibrium has highest bid x/2 + ¼ ln x + O(1) and expected payment x/6 + ¼ ln x + O(1).",
+      "datePublished": "2026-12-07",
+      "inLanguage": "en",
+      "url": "https://jarikuikanmaki.com/games/#auctions",
+      "sameAs": "https://doi.org/10.5281/zenodo.24950529",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Jaakko Kulhia"
+        },
+        {
+          "@type": "Person",
+          "name": "Jari Kuikanmäki",
+          "url": "https://jarikuikanmaki.com/",
+          "sameAs": "https://orcid.org/0009-0007-3667-0355"
+        }
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "Zenodo",
+        "url": "https://zenodo.org"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI",
+          "value": "10.5281/zenodo.24950529"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI",
+          "value": "10.5281/zenodo.24948719"
+        }
+      ],
+      "isPartOf": {
+        "@id": "https://jarikuikanmaki.com/games/"
+      },
+      "hasPart": [
+        {
+          "@type": "SoftwareSourceCode",
+          "name": "Programs",
+          "codeRepository": "https://github.com/jaakkokulhia/game-theory-pack/tree/main/auctions",
+          "programmingLanguage": "Python"
+        },
+        {
+          "@type": "SoftwareSourceCode",
+          "name": "Lean proofs",
+          "codeRepository": "https://github.com/jaakkokulhia/game-theory-pack/tree/main/auctions/lean",
+          "programmingLanguage": "Lean"
+        }
+      ],
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "creditText": "Created using Claude Opus 5.5 and Claude Fable 5.2.",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "aiModel",
+          "name": "AI model",
+          "value": "Claude Opus 5.5"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "aiModel",
+          "name": "AI model",
+          "value": "Claude Fable 5.2"
+        }
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://jarikuikanmaki.com/games/#von-neumann",
+      "headline": "Solutions to Twenty-Eight Problems on von Neumann Poker",
+      "name": "Solutions to Twenty-Eight Problems on von Neumann Poker",
+      "abstract": "Von Neumann and Morgenstern solved their poker model explicitly, in pure strategies, and already pointed to three extensions whose combination they left unsolved: discrete hands, several bet sizes and raises. We take up these and other extensions, seeking a new explicit solution for each and asking when pure strategies suffice. On a deck of n cards we give the value for every size and bet, and the sizes with equilibria in pure strategies. We solve the game for arbitrary and dependent hand distributions, several bet sizes and any number of raises, where the value is a continued fraction. We answer the open questions on their variant with simultaneous bids, solve a game with all three features, and treat three players.",
+      "description": "Von Neumann and Morgenstern solved their poker model explicitly, in pure strategies, and already pointed to three extensions whose combination they left unsolved: discrete hands, several bet sizes and raises. We take up these and other extensions, seeking a new explicit solution for each and asking when pure strategies suffice. On a deck of n cards we give the value for every size and bet, and the sizes with equilibria in pure strategies. We solve the game for arbitrary and dependent hand distributions, several bet sizes and any number of raises, where the value is a continued fraction. We answer the open questions on their variant with simultaneous bids, solve a game with all three features, and treat three players.",
+      "datePublished": "2026-12-04",
+      "inLanguage": "en",
+      "url": "https://jarikuikanmaki.com/games/#von-neumann",
+      "sameAs": "https://doi.org/10.5281/zenodo.24840890",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Jaakko Kulhia"
+        },
+        {
+          "@type": "Person",
+          "name": "Jari Kuikanmäki",
+          "url": "https://jarikuikanmaki.com/",
+          "sameAs": "https://orcid.org/0009-0007-3667-0355"
+        }
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "Zenodo",
+        "url": "https://zenodo.org"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI",
+          "value": "10.5281/zenodo.24840890"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI",
+          "value": "10.5281/zenodo.24840889"
+        }
+      ],
+      "isPartOf": {
+        "@id": "https://jarikuikanmaki.com/games/"
+      },
+      "hasPart": [
+        {
+          "@type": "SoftwareSourceCode",
+          "name": "Programs",
+          "codeRepository": "https://github.com/jaakkokulhia/game-theory-pack/tree/main/von_neumann",
+          "programmingLanguage": "Python"
+        },
+        {
+          "@type": "SoftwareSourceCode",
+          "name": "Lean proofs",
+          "codeRepository": "https://github.com/jaakkokulhia/game-theory-pack/tree/main/von_neumann/lean",
+          "programmingLanguage": "Lean"
+        }
+      ],
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "creditText": "Created using Claude Opus 5.5 and Claude Fable 5.2.",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "aiModel",
+          "name": "AI model",
+          "value": "Claude Opus 5.5"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "aiModel",
+          "name": "AI model",
+          "value": "Claude Fable 5.2"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans:    ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            display: ['"Space Grotesk"', 'Inter', 'sans-serif'],
+          },
+          colors: {
+            background: 'hsl(var(--background))',
+            foreground: 'hsl(var(--foreground))',
+            card:       'hsl(var(--card))',
+            border:     'hsl(var(--border))',
+            accent:     'hsl(var(--accent))',
+            muted: { foreground: 'hsl(var(--muted-foreground))' },
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css?v=20261211a" />
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-L17YYREQ51"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-L17YYREQ51');
+  </script>
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '977885917988328');
+  fbq('track', 'PageView');
+  </script>
+</head>
+
+<body class="games-page bg-background text-foreground font-sans overflow-x-hidden">
+  <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=977885917988328&ev=PageView&noscript=1" alt="" /></noscript>
+
+  <div id="site-header"></div>
+
+  <main>
+    <section id="top">
+      <div class="container-narrow py-16 sm:py-24">
+        <div class="mx-auto max-w-3xl">
+          <span class="eyebrow">Artificial intelligence research</span>
+          <h1 class="mt-6 font-display text-4xl font-bold leading-[1.05] sm:text-5xl lg:text-6xl">Exact Discrete Games</h1>
+          <p class="mt-6 max-w-3xl text-base leading-relaxed text-muted-foreground sm:text-lg">
+            Exact closed-form solutions to discrete strategic problems under uncertainty, starting with discrete versions of games.
+            Each preprint is paired with the programs that compute its results and the Lean proofs that check them.
+          </p>
+          <p class="mt-4 max-w-3xl text-base leading-relaxed text-muted-foreground sm:text-lg">
+            The research on this page is created using Claude AI models.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="papers" aria-label="Preprints">
+      <div class="container-narrow pb-16 sm:pb-24">
+        <div class="mx-auto max-w-3xl">
+          
+          <article id="kuhn" class="games-card scroll-mt-28 border-t border-border py-10 sm:py-12">
+            <p class="text-xs font-semibold uppercase tracking-[0.18em] text-accent">Preprint · 7 December 2026</p>
+            <h2 class="mt-3 font-display text-2xl font-bold leading-tight sm:text-3xl">Kuhn Poker with n Cards and Any Bet Size: The Value and Optimal Play Without Randomisation</h2>
+            <p class="mt-3 text-sm text-muted-foreground">Jaakko Kulhia · Jari Kuikanmäki</p>
+            <p class="mt-1 text-sm text-muted-foreground">Created using Claude Opus 5.5 and Claude Fable 5.2.</p>
+            <p class="mt-4 max-w-3xl text-base leading-relaxed text-muted-foreground">We study Kuhn poker with a deck of n cards and a bet of β chips. For the bet 1, optimal strategies had been computed numerically, without a proof for general n. For every β &gt; 0 and every n above explicit bounds, we give the value, describe all optimal strategies, and characterise when each player can play optimally without randomising. For the bet 1 we settle every deck size: the first player can do without randomisation exactly when n ≡ 1, 11 or 13 (mod 18), the second exactly when n ≡ 1 (mod 6), and we determine what randomisation is worth to each. For every rational bet it is worth at most of order 1/n² chips per deal to the first player and 1/n to the second.</p>
+            <div class="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.24950569" target="_blank" rel="noopener noreferrer">Preprint</a>
+              <a class="btn btn-outline" href="https://github.com/jaakkokulhia/game-theory-pack/tree/main/kuhn" target="_blank" rel="noopener noreferrer">Programs</a>
+              <a class="btn btn-outline" href="https://github.com/jaakkokulhia/game-theory-pack/tree/main/kuhn/lean" target="_blank" rel="noopener noreferrer">Lean proofs</a>
+              <button type="button" class="btn btn-outline" data-games-cite>Cite</button>
+              <button type="button" class="btn btn-outline" data-games-share data-share-url="https://jarikuikanmaki.com/games/#kuhn">Share</button>
+            </div>
+            <pre class="games-cite-payload" hidden>Kulhia, Jaakko, and Jari Kuikanmäki. 2026. “Kuhn Poker with n Cards and Any Bet Size: The Value and Optimal Play Without Randomisation.” Zenodo. https://doi.org/10.5281/zenodo.24950569
+
+@misc{kulhia2026kuhn,
+  author = {Kulhia, Jaakko and Kuikanmäki, Jari},
+  title = {Kuhn Poker with n Cards and Any Bet Size: The Value and Optimal Play Without Randomisation},
+  year = {2026},
+  publisher = {Zenodo},
+  doi = {10.5281/zenodo.24950569},
+  url = {https://doi.org/10.5281/zenodo.24950569}
+}</pre>
+            <p class="games-action-status mt-3 text-sm text-muted-foreground" aria-live="polite"></p>
+          </article>
+
+          <article id="war" class="games-card scroll-mt-28 border-t border-border py-10 sm:py-12">
+            <p class="text-xs font-semibold uppercase tracking-[0.18em] text-accent">Preprint · 7 December 2026</p>
+            <h2 class="mt-3 font-display text-2xl font-bold leading-tight sm:text-3xl">Equilibria of the Finite War of Attrition</h2>
+            <p class="mt-3 text-sm text-muted-foreground">Jaakko Kulhia · Jari Kuikanmäki</p>
+            <p class="mt-1 text-sm text-muted-foreground">Created using Claude Opus 5.5 and Claude Fable 5.2.</p>
+            <p class="mt-4 max-w-3xl text-base leading-relaxed text-muted-foreground">In the finite war of attrition, two players choose quitting times in {0, . . . , x}; both pay one unit per period until the first quits, the other wins a prize V, and a tie gives each the share α ≤ ½. Its symmetric equilibrium was known for α &gt; 0; we found no earlier determination of its other equilibria. We give the symmetric equilibrium as a backward recursion, with payoff αV times the probability of quitting at once if αV &lt; x. For V &gt; 1 and αV ∉ ℤ, there are 1 + 2 max(0, x − ⌊αV⌋) subgame-perfect equilibria, and every Nash equilibrium is symmetric or has a player conceding at once; for V &lt; 1 there are 3ˣ. With private values and bids on a grid, symmetric pure equilibria exist only for x ≤ 3.</p>
+            <div class="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.24950558" target="_blank" rel="noopener noreferrer">Preprint</a>
+              <a class="btn btn-outline" href="https://github.com/jaakkokulhia/game-theory-pack/tree/main/war" target="_blank" rel="noopener noreferrer">Programs</a>
+              <a class="btn btn-outline" href="https://github.com/jaakkokulhia/game-theory-pack/tree/main/war/lean" target="_blank" rel="noopener noreferrer">Lean proofs</a>
+              <button type="button" class="btn btn-outline" data-games-cite>Cite</button>
+              <button type="button" class="btn btn-outline" data-games-share data-share-url="https://jarikuikanmaki.com/games/#war">Share</button>
+            </div>
+            <pre class="games-cite-payload" hidden>Kulhia, Jaakko, and Jari Kuikanmäki. 2026. “Equilibria of the Finite War of Attrition.” Zenodo. https://doi.org/10.5281/zenodo.24950558
+
+@misc{kulhia2026war,
+  author = {Kulhia, Jaakko and Kuikanmäki, Jari},
+  title = {Equilibria of the Finite War of Attrition},
+  year = {2026},
+  publisher = {Zenodo},
+  doi = {10.5281/zenodo.24950558},
+  url = {https://doi.org/10.5281/zenodo.24950558}
+}</pre>
+            <p class="games-action-status mt-3 text-sm text-muted-foreground" aria-live="polite"></p>
+          </article>
+
+          <article id="auctions" class="games-card scroll-mt-28 border-t border-border py-10 sm:py-12">
+            <p class="text-xs font-semibold uppercase tracking-[0.18em] text-accent">Preprint · 7 December 2026</p>
+            <h2 class="mt-3 font-display text-2xl font-bold leading-tight sm:text-3xl">Equilibria of Discrete First-Price and All-Pay Auctions and Their Continuous Benchmarks</h2>
+            <p class="mt-3 text-sm text-muted-foreground">Jaakko Kulhia · Jari Kuikanmäki</p>
+            <p class="mt-1 text-sm text-muted-foreground">Created using Claude Opus 5.5 and Claude Fable 5.2.</p>
+            <p class="mt-4 max-w-3xl text-base leading-relaxed text-muted-foreground">We study first-price and all-pay auctions in which values and bids lie in {0, 1, . . . , x} and values are independent and uniform. The existence of pure equilibria was known only in part, and the distance of equilibria from those of the continuous auctions had not been measured. In the first-price auction with three bidders, a symmetric pure equilibrium exists if and only if x is not a multiple of 3 or x ≤ 3; apart from x = 3, a bidder with value v bids ⌊2v/3⌋. In the all-pay auction with two bidders, pure equilibria exist if and only if x ≤ 5 or x = 8, under either tie rule. When ties are lost, the symmetric mixed equilibrium has highest bid x/2 + ¼ ln x + O(1) and expected payment x/6 + ¼ ln x + O(1).</p>
+            <div class="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.24950529" target="_blank" rel="noopener noreferrer">Preprint</a>
+              <a class="btn btn-outline" href="https://github.com/jaakkokulhia/game-theory-pack/tree/main/auctions" target="_blank" rel="noopener noreferrer">Programs</a>
+              <a class="btn btn-outline" href="https://github.com/jaakkokulhia/game-theory-pack/tree/main/auctions/lean" target="_blank" rel="noopener noreferrer">Lean proofs</a>
+              <button type="button" class="btn btn-outline" data-games-cite>Cite</button>
+              <button type="button" class="btn btn-outline" data-games-share data-share-url="https://jarikuikanmaki.com/games/#auctions">Share</button>
+            </div>
+            <pre class="games-cite-payload" hidden>Kulhia, Jaakko, and Jari Kuikanmäki. 2026. “Equilibria of Discrete First-Price and All-Pay Auctions and Their Continuous Benchmarks.” Zenodo. https://doi.org/10.5281/zenodo.24950529
+
+@misc{kulhia2026auctions,
+  author = {Kulhia, Jaakko and Kuikanmäki, Jari},
+  title = {Equilibria of Discrete First-Price and All-Pay Auctions and Their Continuous Benchmarks},
+  year = {2026},
+  publisher = {Zenodo},
+  doi = {10.5281/zenodo.24950529},
+  url = {https://doi.org/10.5281/zenodo.24950529}
+}</pre>
+            <p class="games-action-status mt-3 text-sm text-muted-foreground" aria-live="polite"></p>
+          </article>
+
+          <article id="von-neumann" class="games-card scroll-mt-28 border-t border-border py-10 sm:py-12">
+            <p class="text-xs font-semibold uppercase tracking-[0.18em] text-accent">Preprint · 4 December 2026</p>
+            <h2 class="mt-3 font-display text-2xl font-bold leading-tight sm:text-3xl">Solutions to Twenty-Eight Problems on von Neumann Poker</h2>
+            <p class="mt-3 text-sm text-muted-foreground">Jaakko Kulhia · Jari Kuikanmäki</p>
+            <p class="mt-1 text-sm text-muted-foreground">Created using Claude Opus 5.5 and Claude Fable 5.2.</p>
+            <p class="mt-4 max-w-3xl text-base leading-relaxed text-muted-foreground">Von Neumann and Morgenstern solved their poker model explicitly, in pure strategies, and already pointed to three extensions whose combination they left unsolved: discrete hands, several bet sizes and raises. We take up these and other extensions, seeking a new explicit solution for each and asking when pure strategies suffice. On a deck of n cards we give the value for every size and bet, and the sizes with equilibria in pure strategies. We solve the game for arbitrary and dependent hand distributions, several bet sizes and any number of raises, where the value is a continued fraction. We answer the open questions on their variant with simultaneous bids, solve a game with all three features, and treat three players.</p>
+            <div class="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+              <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.24840890" target="_blank" rel="noopener noreferrer">Preprint</a>
+              <a class="btn btn-outline" href="https://github.com/jaakkokulhia/game-theory-pack/tree/main/von_neumann" target="_blank" rel="noopener noreferrer">Programs</a>
+              <a class="btn btn-outline" href="https://github.com/jaakkokulhia/game-theory-pack/tree/main/von_neumann/lean" target="_blank" rel="noopener noreferrer">Lean proofs</a>
+              <button type="button" class="btn btn-outline" data-games-cite>Cite</button>
+              <button type="button" class="btn btn-outline" data-games-share data-share-url="https://jarikuikanmaki.com/games/#von-neumann">Share</button>
+            </div>
+            <pre class="games-cite-payload" hidden>Kulhia, Jaakko, and Jari Kuikanmäki. 2026. “Solutions to Twenty-Eight Problems on von Neumann Poker.” Zenodo. https://doi.org/10.5281/zenodo.24840890
+
+@misc{kulhia2026vonneumann,
+  author = {Kulhia, Jaakko and Kuikanmäki, Jari},
+  title = {Solutions to Twenty-Eight Problems on von Neumann Poker},
+  year = {2026},
+  publisher = {Zenodo},
+  doi = {10.5281/zenodo.24840890},
+  url = {https://doi.org/10.5281/zenodo.24840890}
+}</pre>
+            <p class="games-action-status mt-3 text-sm text-muted-foreground" aria-live="polite"></p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script>
+    (async () => {
+      const load = async (id, url) => {
+        const res = await fetch(url, { cache: "no-cache" });
+        document.getElementById(id).innerHTML = await res.text();
+      };
+      await Promise.all([
+        load("site-header", "/header.html"),
+        load("site-footer", "/footer.html"),
+      ]);
+      document.querySelectorAll('a[href="/games/"]').forEach((a) => a.setAttribute("aria-current", "page"));
+      document.dispatchEvent(new Event("site-partials-loaded"));
+    })();
+
+    async function copyText(text) {
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          await navigator.clipboard.writeText(text);
+          return;
+        }
+      } catch (err) {}
+      const area = document.createElement("textarea");
+      area.value = text;
+      area.setAttribute("readonly", "");
+      area.style.position = "fixed";
+      area.style.left = "-9999px";
+      document.body.appendChild(area);
+      area.select();
+      const ok = document.execCommand("copy");
+      area.remove();
+      if (!ok) throw new Error("copy failed");
+    }
+
+    function flash(button, message) {
+      const card = button.closest("article");
+      const status = card && card.querySelector(".games-action-status");
+      if (!status) return;
+      status.textContent = message;
+      window.setTimeout(() => {
+        if (status.textContent === message) status.textContent = "";
+      }, 2000);
+    }
+
+    document.addEventListener("click", async (event) => {
+      const cite = event.target.closest("[data-games-cite]");
+      const share = event.target.closest("[data-games-share]");
+      const button = cite || share;
+      if (!button) return;
+      const card = button.closest("article");
+      try {
+        if (cite) {
+          const payload = card.querySelector(".games-cite-payload");
+          await copyText(payload ? payload.textContent.trim() : "");
+          flash(button, "Citation copied.");
+        } else {
+          await copyText(button.getAttribute("data-share-url") || "");
+          flash(button, "Link copied.");
+        }
+      } catch (err) {
+        flash(button, "Could not copy.");
+      }
+    });
+  </script>
+</body>
+</html>
