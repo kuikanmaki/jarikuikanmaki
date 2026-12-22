@@ -3,6 +3,20 @@
   "github_branch": "main",
   "papers": [
     {
+      "id": "johnson",
+      "concept_doi": "10.5281/zenodo.25483647",
+      "archive_file": "johnson-conjecture-archive.zip",
+      "order": 5,
+      "models": ["Claude Opus 5.5", "Claude Fable 5.2"]
+    },
+    {
+      "id": "kuhn-randomisation",
+      "concept_doi": "10.5281/zenodo.25213484",
+      "github_folder": "kuhn_randomisation",
+      "order": 6,
+      "models": ["Claude Opus 5.5", "Claude Fable 5.2"]
+    },
+    {
       "id": "kuhn",
       "concept_doi": "10.5281/zenodo.24948516",
       "github_folder": "kuhn",

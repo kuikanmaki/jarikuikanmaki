@@ -120,6 +120,27 @@ def bibtex(key: str, authors_inverted: list[str], year: str, title: str, doi: st
     )
 
 
+def bibtex_key(authors_inverted: list[str], year: str, paper_id: str) -> str:
+    family = authors_inverted[0].split(",", 1)[0].strip().lower()
+    family = family.replace("ä", "a").replace("ö", "o").replace("å", "a")
+    family = re.sub(r"[^a-z0-9]", "", family) or "paper"
+    return f"{family}{year}{paper_id.replace('-', '')}"
+
+
+def source_urls(stub: dict, record: dict, repo: str, branch: str) -> tuple[str, str]:
+    archive = (stub.get("archive_file") or "").strip()
+    if archive:
+        recid = record.get("id")
+        if not recid:
+            raise SystemExit(f"{stub['id']} latest record has no id")
+        url = f"https://zenodo.org/records/{recid}/files/{archive}?download=1"
+        return url, url
+    folder = (stub.get("github_folder") or "").strip("/")
+    if not folder:
+        raise SystemExit(f"{stub['id']} needs github_folder or archive_file")
+    return f"{repo}/tree/{branch}/{folder}", f"{repo}/tree/{branch}/{folder}/lean"
+
+
 def models_sentence(models: list[str]) -> str:
     names = [name.strip() for name in models if name and name.strip()]
     if not names:
@@ -148,7 +169,7 @@ def load_papers() -> list[dict]:
         published = meta.get("publication_date") or ""
         if len(published) < 10:
             raise SystemExit(f"{stub['id']} has no publication date")
-        folder = stub["github_folder"].strip("/")
+        programs_url, lean_url = source_urls(stub, record, repo, branch)
         license_id = (meta.get("license") or {}).get("id") or ""
         rows.append(
             {
@@ -164,8 +185,8 @@ def load_papers() -> list[dict]:
                 "concept_doi": record.get("conceptdoi") or stub["concept_doi"],
                 "zenodo_url": f"https://doi.org/{doi}",
                 "license_url": LICENSE_URLS.get(license_id, ""),
-                "programs_url": f"{repo}/tree/{branch}/{folder}",
-                "lean_url": f"{repo}/tree/{branch}/{folder}/lean",
+                "programs_url": programs_url,
+                "lean_url": lean_url,
                 "models": [str(name).strip() for name in stub.get("models") or [] if str(name).strip()],
             }
         )
@@ -179,7 +200,7 @@ def article_html(row: dict) -> str:
     authors = " · ".join(html.escape(natural_name(name)) for name in row["authors"])
     cite = citation_text(row["authors"], row["year"], row["title"], row["doi"])
     bib = bibtex(
-        f"kulhia{row['year']}{row['id'].replace('-', '')}",
+        bibtex_key(row["authors"], row["year"], row["id"]),
         row["authors"],
         row["year"],
         row["title"],
